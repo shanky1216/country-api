@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+header.dark, main.dark, nav.dark {
+  background-color: rgb(36, 39, 46);
+  color: whitesmoke;
+}
+
+input.dark, select.dark{
+    background-color:  rgb(61, 67, 80);
+    color:whitesmoke;
+    border: 2px solid rgb(100, 100, 100);
+}
+
+header, main, nav{
+      background-color:white;
+      color:black;
+}
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
